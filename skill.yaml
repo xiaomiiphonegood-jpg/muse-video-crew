@@ -1,0 +1,5 @@
+name: "muse-video-crew"
+title: "Muse 视频班组"
+description: "一个 skill 做全部短视频：拆解、改编、审核、提示词、出片、验片加导演思路，专为 Muse 设计，通用流程，任何短视频都能用。v1 把 5 个 skill 融进一个，例子见 references/cases/。Muse 一人分饰六岗，按顺序交接，人只卡脚本和提示词两道门，不自动连跑。v1 加了快照有效期、逐段验台词、免令牌说话人分辨、Wav2Lip 专节和一条命令拼片。"
+category: "Work and knowledge"
+include_in_prompt: true

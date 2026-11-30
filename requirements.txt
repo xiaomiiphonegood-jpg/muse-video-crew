@@ -1,0 +1,8 @@
+# muse-video-crew tools/ 的第三方依赖，一键安装：
+# pip install -r requirements.txt
+Pillow
+numpy
+faster-whisper
+av
+imageio-ffmpeg
+librosa
